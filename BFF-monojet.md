@@ -13,6 +13,8 @@ Mass of DM candidate was kept as 1 GeV (approx. equal to the mass of proton).
 
 Mass of X2 was taken to be 10 TeV (heavy mediator).
 
+![Values of cross section at different values of mass of X1](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/Cross_Section.png)
+
 
 
 ## **3. KINEMATICAL DISTRIBUTIONS** 
