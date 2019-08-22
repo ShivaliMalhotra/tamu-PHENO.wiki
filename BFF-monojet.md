@@ -1,6 +1,12 @@
 Welcome to the tamu-PHENO wiki!
 
-![](https://github.com/athompson-tamu/monojet/blob/master/images/lagrangian.PNG)
+1. THEORY FRAMEWORK
+
+
+For more information on the model and MadGraph refer to : [Adrian's Git](https://github.com/athompson-tamu/monojet) page
+
+
+
 In the following guide, we will generate Feynman diagrams for a monojet process, simulate proton-proton collisions in the CMS detector using the given BSM interactions, and analyze the data with ROOT.
 
 Get the model here: https://github.com/athompson-tamu/monojet/blob/master/BaryogenX2N1Maj_withLeft.tar.gz and untar it in your <MG5_directory>/models/ folder.
