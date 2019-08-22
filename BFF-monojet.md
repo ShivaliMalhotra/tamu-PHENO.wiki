@@ -18,22 +18,31 @@ Mass of X2 was taken to be 10 TeV (heavy mediator).
 This table shows the cross section value at different values of mass of X1.
 
 
+The following SM backgrounds were generated using MadGraph:
+* W (lv) + jets
+* Z (vv) + jets
+* Diboson (WW, WZ and ZZ)
+* TTbar
+
 ## **3. KINEMATICAL DISTRIBUTIONS** 
 
 The following selection cuts were used for this study:
-* b-jet:  pT > 20 GeV; eta < 2.5
-* non b-jet:  pT > 100 GeV
+* b-jet:  highest pT jet in the event with BTag==1; pT > 20 GeV; eta < 2.5
+* non b-jet:  highest pT jet in the event with BTag==0; pT > 100 GeV
 * MET > 100 GeV
 
 Using the above selection criteria, following distributions were obtained:
 
 ![bjet_pT](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/bjet_pt_ratio.png)
+
 This plot shows the pT of b-jets after passing the selection cuts.
 
 ![non b-jet pT](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/nbjet_pt_ratio.png)
+
 This plot shows the pT of non b-jets after passing the selection cuts.
 
 ![MET](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/MET_ratio.png)
+
 This plot shows the missing energy after passing the selection cuts.
 
 ## **4. mT PLOT AFTER SELECTION**
