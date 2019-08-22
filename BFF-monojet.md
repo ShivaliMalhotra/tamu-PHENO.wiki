@@ -8,9 +8,14 @@ For more information on the model and MadGraph refer to [Adrian's Git](https://g
 
 ## **2. SIGNAL AND SM BACKGROUNDS**
 
-The following parameters were considered while generating signal sample:
+Signal sample was generated using the following parameters :
+
 
 ## **3. KINEMATICAL DISTRIBUTIONS** 
+
+The following selection cuts were used so far for this study:
+
+
 
 ## **4. mT PLOT AFTER SELECTION**
 
