@@ -16,7 +16,7 @@ Mass of X2 was taken to be 10 TeV (heavy mediator).
 
 ![Table 1](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/7953e051320f215d1da0c18cb2e500f61f383912/images/Cross_Section.png)
 
-This table shows the cross section value at different values of mass of X1.
+This table shows the cross section value at different values of mass of X1 while keeping lambda1 = lambda2 = 0.1.
 
 
 The following SM backgrounds were generated using MadGraph:
