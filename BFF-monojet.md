@@ -1,6 +1,6 @@
 Welcome to the tamu-PHENO wiki!
 
-# **1. THEORY FRAMEWORK**
+## **1. THEORY FRAMEWORK**
 
 
 For more information on the model and MadGraph refer to : [Adrian's Git](https://github.com/athompson-tamu/monojet) page
