@@ -3,16 +3,16 @@ Welcome to the tamu-PHENO wiki!
 ## **1. THEORY FRAMEWORK**
 
 
-For more information on the model and MadGraph refer to : [Adrian's Git](https://github.com/athompson-tamu/monojet) page
+For more information on the model and MadGraph refer to [Adrian's Git](https://github.com/athompson-tamu/monojet) page
 
 
+## **2. SIGNAL AND SM BACKGROUNDS**
 
-In the following guide, we will generate Feynman diagrams for a monojet process, simulate proton-proton collisions in the CMS detector using the given BSM interactions, and analyze the data with ROOT.
+The following parameters were considered while generating signal sample:
 
-Get the model here: https://github.com/athompson-tamu/monojet/blob/master/BaryogenX2N1Maj_withLeft.tar.gz and untar it in your <MG5_directory>/models/ folder.
+## **3. KINEMATICAL DISTRIBUTIONS** 
 
-****(1) MadGraph: Drawing the Feynman Diagrams****
+## **4. mT PLOT AFTER SELECTION**
 
-Using the model linked above, we want MG5 to draw all the feynman diagrams for the final state (N,u,b) where N is the dark matter (DM), u is a light jet, and b is a BTagged jet. We specifically want the following diagram to be the dominate production mode among the diagrams generated:
-
-
+## **5. REFERENCES AND TALKS**
+1. 
