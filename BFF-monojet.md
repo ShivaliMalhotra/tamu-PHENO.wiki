@@ -15,6 +15,7 @@ Mass of X2 was taken to be 10 TeV (heavy mediator).
 
 ![Values of cross section at different values of mass of X1](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/Cross_Section.png)
 
+This table shows the cross section value at different values of mass of X1.
 
 
 ## **3. KINEMATICAL DISTRIBUTIONS** 
@@ -26,9 +27,15 @@ The following selection cuts were used for this study:
 
 Using the above selection criteria, following distributions were obtained:
 
+![bjet_pT](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/bjet_pt_ratio.png)
 
+![non b-jet pT](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/nbjet_pt_ratio.png)
+
+![MET](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/MET_ratio.png)
 
 ## **4. mT PLOT AFTER SELECTION**
+
+![mT](https://github.com/ShivaliMalhotra/tamu-PHENO/blob/master/images/MT_new.png)
 
 ## **5. REFERENCES AND TALKS**
 1. Slides explaining the motivation behind this work and progress so far : [Teruki's Slides](https://www.dropbox.com/s/k0anzxuig7eoyd6/190822_Project_BFF_nonthermal_DM_v5.pdf?dl=0)
