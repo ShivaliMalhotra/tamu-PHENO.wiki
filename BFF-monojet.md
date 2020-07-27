@@ -24,6 +24,7 @@ The following SM backgrounds were generated using MadGraph:
 * Z (vv) + jets
 * Diboson (WW, WZ and ZZ)
 * TTbar
+
 These backgrounds are generated using the given [Madgraph commands](https://github.com/ShivaliMalhotra/tamu-PHENO/commit/7953e051320f215d1da0c18cb2e500f61f383912#commitcomment-40930556)
 
 ## **3. KINEMATICAL DISTRIBUTIONS** 
